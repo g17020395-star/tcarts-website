@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact – TC Arts</title>
+  <meta name="description" content="Get in touch with TC Arts. Call, WhatsApp, or visit our studio." />
+  <link rel="stylesheet" href="/src/css/global.css" />
+</head>
+<body>
+  <div class="main-content">
+    <section class="page-header">
+      <div class="container">
+        <h1>Contact <span class="gradient-text">Us</span></h1>
+        <p>We'd love to hear from you</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="max-width:1000px;">
+        <div class="grid grid-2" style="gap:2rem;">
+          <!-- Contact Info -->
+          <div>
+            <div class="glass-card" style="padding:2rem;margin-bottom:1.5rem;">
+              <h3 style="margin-bottom:1.5rem;">📞 Get In Touch</h3>
+
+              <div style="display:flex;align-items:center;gap:1rem;margin-bottom:1.5rem;">
+                <div style="width:50px;height:50px;background:var(--accent-gradient);border-radius:var(--radius-md);display:flex;align-items:center;justify-content:center;font-size:1.3rem;flex-shrink:0;">📱</div>
+                <div>
+                  <h4>Phone</h4>
+                  <a href="tel:+91XXXXXXXXXX" style="color:var(--accent-secondary);">+91 XXXXX XXXXX</a>
+                </div>
+              </div>
+
+              <div style="display:flex;align-items:center;gap:1rem;margin-bottom:1.5rem;">
+                <div style="width:50px;height:50px;background:linear-gradient(135deg,#25d366,#128c7e);border-radius:var(--radius-md);display:flex;align-items:center;justify-content:center;font-size:1.3rem;flex-shrink:0;">💬</div>
+                <div>
+                  <h4>WhatsApp</h4>
+                  <a href="https://wa.me/91XXXXXXXXXX" target="_blank" style="color:var(--success);">Chat with us on WhatsApp</a>
+                </div>
+              </div>
+
+              <div style="display:flex;align-items:center;gap:1rem;margin-bottom:1.5rem;">
+                <div style="width:50px;height:50px;background:linear-gradient(135deg,#e1306c,#f77737);border-radius:var(--radius-md);display:flex;align-items:center;justify-content:center;font-size:1.3rem;flex-shrink:0;">📸</div>
+                <div>
+                  <h4>Instagram</h4>
+                  <a href="https://instagram.com/tcarts" target="_blank" style="color:var(--accent-secondary);">@tcarts</a>
+                </div>
+              </div>
+
+              <div style="display:flex;align-items:center;gap:1rem;margin-bottom:1.5rem;">
+                <div style="width:50px;height:50px;background:var(--accent-gradient);border-radius:var(--radius-md);display:flex;align-items:center;justify-content:center;font-size:1.3rem;flex-shrink:0;">📍</div>
+                <div>
+                  <h4>Location</h4>
+                  <p style="color:var(--text-secondary);">Your City, State, India</p>
+                </div>
+              </div>
+
+              <div style="display:flex;align-items:center;gap:1rem;">
+                <div style="width:50px;height:50px;background:var(--accent-gradient);border-radius:var(--radius-md);display:flex;align-items:center;justify-content:center;font-size:1.3rem;flex-shrink:0;">🕐</div>
+                <div>
+                  <h4>Business Hours</h4>
+                  <p style="color:var(--text-secondary);">Mon – Sat: 9 AM – 8 PM</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- WhatsApp CTA -->
+            <a href="https://wa.me/91XXXXXXXXXX?text=Hi%20TC%20Arts!" target="_blank" class="btn btn-success btn-lg" style="width:100%;">
+              💬 Chat on WhatsApp
+            </a>
+          </div>
+
+          <!-- Map & Contact Form -->
+          <div>
+            <div class="glass-card" style="padding:2rem;margin-bottom:1.5rem;">
+              <h3 style="margin-bottom:1rem;">📍 Find Us</h3>
+              <div style="border-radius:var(--radius-md);overflow:hidden;aspect-ratio:16/10;">
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d387193.30596698663!2d-74.25987368715491!3d40.69714941932609!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDQxJzQ5LjciTiA3NMKwMTUnMzUuNiJX!5e0!3m2!1sen!2sin!4v1234567890"
+                  width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"></iframe>
+              </div>
+            </div>
+
+            <div class="glass-card" style="padding:2rem;">
+              <h3 style="margin-bottom:1rem;">✉️ Send Message</h3>
+              <form id="contactForm">
+                <div class="form-group">
+                  <label for="contactName">Name</label>
+                  <input type="text" id="contactName" class="form-control" placeholder="Your name" required />
+                </div>
+                <div class="form-group">
+                  <label for="contactMsg">Message</label>
+                  <textarea id="contactMsg" class="form-control" rows="3" placeholder="Your message..." required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width:100%;">Send Message 📤</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script type="module" src="/src/js/contact.js"></script>
+</body>
+</html>

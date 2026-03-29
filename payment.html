@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Payment – TC Arts</title>
+  <meta name="description" content="Complete your payment via UPI for your TC Arts order." />
+  <link rel="stylesheet" href="/src/css/global.css" />
+</head>
+<body>
+  <div class="main-content">
+    <section class="page-header">
+      <div class="container">
+        <h1>Complete <span class="gradient-text">Payment</span></h1>
+        <p>Pay securely via UPI</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="max-width:600px;">
+        <div class="glass-card" style="padding:2rem;text-align:center;">
+          <!-- Order Summary -->
+          <div style="margin-bottom:2rem;text-align:left;">
+            <h3 style="margin-bottom:1rem;">📋 Order Summary</h3>
+            <div style="display:flex;justify-content:space-between;margin-bottom:0.5rem;">
+              <span style="color:var(--text-muted);">Order ID:</span>
+              <span id="orderId" style="font-weight:600;">–</span>
+            </div>
+            <div style="display:flex;justify-content:space-between;margin-bottom:0.5rem;">
+              <span style="color:var(--text-muted);">Product:</span>
+              <span id="productName" style="font-weight:600;">–</span>
+            </div>
+            <div style="display:flex;justify-content:space-between;margin-bottom:0.5rem;">
+              <span style="color:var(--text-muted);">Total Amount:</span>
+              <span id="totalAmount" style="font-weight:600;">–</span>
+            </div>
+            <div style="display:flex;justify-content:space-between;margin-bottom:0.5rem;">
+              <span style="color:var(--text-muted);">Payment Type:</span>
+              <span id="payType" style="font-weight:600;">–</span>
+            </div>
+            <div style="display:flex;justify-content:space-between;padding-top:0.75rem;border-top:1px solid var(--border-color);">
+              <strong style="font-size:1.1rem;">Amount to Pay:</strong>
+              <strong id="amountToPay" style="font-size:1.3rem;color:var(--success);">–</strong>
+            </div>
+          </div>
+
+          <!-- UPI Payment -->
+          <div style="margin-bottom:2rem;">
+            <div style="font-size:3rem;margin-bottom:1rem;">📱</div>
+            <h3 style="margin-bottom:0.5rem;">Pay via UPI</h3>
+            <p style="font-size:0.9rem;color:var(--text-muted);margin-bottom:1.5rem;">Click the button below to open your UPI app and complete payment</p>
+            <a id="upiLink" href="#" class="btn btn-primary btn-lg" style="width:100%;margin-bottom:1rem;">
+              Pay Now via UPI 💳
+            </a>
+            <p style="font-size:0.8rem;color:var(--text-muted);">Supports: GPay, PhonePe, Paytm, BHIM & all UPI apps</p>
+          </div>
+
+          <!-- Manual Payment Info -->
+          <div class="glass-card" style="padding:1.5rem;text-align:left;background:rgba(124,58,237,0.05);">
+            <h4 style="margin-bottom:0.75rem;">💡 Manual UPI Transfer</h4>
+            <p style="font-size:0.9rem;margin-bottom:0.5rem;">UPI ID: <strong style="color:var(--accent-secondary);">yourupi@upi</strong></p>
+            <p style="font-size:0.8rem;color:var(--text-muted);">After payment, click "I've Paid" below to confirm.</p>
+          </div>
+
+          <div style="margin-top:1.5rem;display:flex;gap:1rem;flex-wrap:wrap;">
+            <button id="confirmBtn" class="btn btn-success btn-lg" style="flex:1;" onclick="confirmPayment()">
+              ✅ I've Paid
+            </button>
+            <a href="/booking.html" class="btn btn-secondary btn-lg" style="flex:1;">
+              ← Back to Booking
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script type="module" src="/src/js/payment.js"></script>
+</body>
+</html>

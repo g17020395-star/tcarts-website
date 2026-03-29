@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services – TC Arts</title>
+  <meta name="description" content="Professional design services: Flex banners, LED boards, social media designs, ads, reels editing, and YouTube video editing." />
+  <link rel="stylesheet" href="/src/css/global.css" />
+</head>
+<body>
+  <div class="main-content">
+    <section class="page-header">
+      <div class="container">
+        <h1>Our <span class="gradient-text">Services</span></h1>
+        <p>Professional design solutions for every need</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!-- Outdoor Services -->
+        <div class="service-section animate-on-scroll" style="margin-bottom:3rem;">
+          <div class="service-header glass-card" style="padding:2rem;margin-bottom:1.5rem;display:flex;align-items:center;gap:1.5rem;cursor:pointer;" onclick="toggleSection('outdoor')">
+            <div style="font-size:2.5rem;">🪧</div>
+            <div style="flex:1;">
+              <h2>Outdoor Advertising</h2>
+              <p>Flex banners, LED boards, and signage solutions</p>
+            </div>
+            <span id="outdoor-arrow" style="font-size:1.5rem;transition:transform 0.3s;">▼</span>
+          </div>
+          <div class="service-items grid grid-2" id="outdoor" style="display:grid;">
+            <div class="glass-card" style="padding:1.5rem;">
+              <img src="https://images.unsplash.com/photo-1588420343618-6141b3784bce?w=500" alt="Flex Banner" style="border-radius:var(--radius-md);aspect-ratio:16/9;object-fit:cover;width:100%;margin-bottom:1rem;">
+              <h4>Flex Banner Printing</h4>
+              <p style="font-size:0.9rem;margin:0.5rem 0 1rem;">High-resolution flex printing for shops, events, political campaigns, and more. Available in all sizes with vibrant, weather-resistant inks.</p>
+              <div style="display:flex;justify-content:space-between;align-items:center;">
+                <span style="color:var(--success);font-weight:700;">Starting ₹450</span>
+                <a href="/booking.html?product=Flex+Banner&price=450" class="btn btn-primary btn-sm">Get Quote</a>
+              </div>
+            </div>
+            <div class="glass-card" style="padding:1.5rem;">
+              <img src="https://images.unsplash.com/photo-1563305145-6c0b82df6587?w=500" alt="LED Board" style="border-radius:var(--radius-md);aspect-ratio:16/9;object-fit:cover;width:100%;margin-bottom:1rem;">
+              <h4>LED Display Boards</h4>
+              <p style="font-size:0.9rem;margin:0.5rem 0 1rem;">Eye-catching LED boards for businesses. High brightness, long life, and custom designs available. Indoor & outdoor options.</p>
+              <div style="display:flex;justify-content:space-between;align-items:center;">
+                <span style="color:var(--success);font-weight:700;">Starting ₹2,500</span>
+                <a href="/booking.html?product=LED+Board&price=2500" class="btn btn-primary btn-sm">Get Quote</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Digital Marketing -->
+        <div class="service-section animate-on-scroll" style="margin-bottom:3rem;">
+          <div class="service-header glass-card" style="padding:2rem;margin-bottom:1.5rem;display:flex;align-items:center;gap:1.5rem;cursor:pointer;" onclick="toggleSection('digital')">
+            <div style="font-size:2.5rem;">📱</div>
+            <div style="flex:1;">
+              <h2>Digital Marketing</h2>
+              <p>Social media posts, ads design, and brand identity</p>
+            </div>
+            <span id="digital-arrow" style="font-size:1.5rem;transition:transform 0.3s;">▼</span>
+          </div>
+          <div class="service-items grid grid-2" id="digital" style="display:grid;">
+            <div class="glass-card" style="padding:1.5rem;">
+              <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=500" alt="Social Media" style="border-radius:var(--radius-md);aspect-ratio:16/9;object-fit:cover;width:100%;margin-bottom:1rem;">
+              <h4>Social Media Post Design</h4>
+              <p style="font-size:0.9rem;margin:0.5rem 0 1rem;">Stunning Instagram, Facebook, and WhatsApp post designs. Professional templates with your brand colors and messaging.</p>
+              <div style="display:flex;justify-content:space-between;align-items:center;">
+                <span style="color:var(--success);font-weight:700;">Starting ₹199</span>
+                <a href="/booking.html?product=Social+Media+Design&price=199" class="btn btn-primary btn-sm">Get Quote</a>
+              </div>
+            </div>
+            <div class="glass-card" style="padding:1.5rem;">
+              <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=500" alt="Ads Design" style="border-radius:var(--radius-md);aspect-ratio:16/9;object-fit:cover;width:100%;margin-bottom:1rem;">
+              <h4>Ads & Campaign Design</h4>
+              <p style="font-size:0.9rem;margin:0.5rem 0 1rem;">Effective ad creatives for Facebook, Google, and Instagram campaigns. Designed to convert and drive engagement.</p>
+              <div style="display:flex;justify-content:space-between;align-items:center;">
+                <span style="color:var(--success);font-weight:700;">Starting ₹399</span>
+                <a href="/booking.html?product=Ad+Design&price=399" class="btn btn-primary btn-sm">Get Quote</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Video Editing -->
+        <div class="service-section animate-on-scroll" style="margin-bottom:3rem;">
+          <div class="service-header glass-card" style="padding:2rem;margin-bottom:1.5rem;display:flex;align-items:center;gap:1.5rem;cursor:pointer;" onclick="toggleSection('video')">
+            <div style="font-size:2.5rem;">🎬</div>
+            <div style="flex:1;">
+              <h2>Video Production</h2>
+              <p>Reels editing, YouTube videos, and promotional content</p>
+            </div>
+            <span id="video-arrow" style="font-size:1.5rem;transition:transform 0.3s;">▼</span>
+          </div>
+          <div class="service-items grid grid-2" id="video" style="display:grid;">
+            <div class="glass-card" style="padding:1.5rem;">
+              <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=500" alt="Reels" style="border-radius:var(--radius-md);aspect-ratio:16/9;object-fit:cover;width:100%;margin-bottom:1rem;">
+              <h4>Instagram Reels Editing</h4>
+              <p style="font-size:0.9rem;margin:0.5rem 0 1rem;">Trending reels with smooth transitions, effects, music sync, and text overlays. Perfect for going viral on social media.</p>
+              <div style="display:flex;justify-content:space-between;align-items:center;">
+                <span style="color:var(--success);font-weight:700;">Starting ₹499</span>
+                <a href="/booking.html?product=Reel+Editing&price=499" class="btn btn-primary btn-sm">Get Quote</a>
+              </div>
+            </div>
+            <div class="glass-card" style="padding:1.5rem;">
+              <img src="https://images.unsplash.com/photo-1536240478700-b869070f9279?w=500" alt="YouTube" style="border-radius:var(--radius-md);aspect-ratio:16/9;object-fit:cover;width:100%;margin-bottom:1rem;">
+              <h4>YouTube Video Editing</h4>
+              <p style="font-size:0.9rem;margin:0.5rem 0 1rem;">Complete YouTube video editing — intros, outros, transitions, color grading, audio mixing, and thumbnail design.</p>
+              <div style="display:flex;justify-content:space-between;align-items:center;">
+                <span style="color:var(--success);font-weight:700;">Starting ₹1,500</span>
+                <a href="/booking.html?product=YouTube+Video+Editing&price=1500" class="btn btn-primary btn-sm">Get Quote</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script type="module" src="/src/js/services.js"></script>
+</body>
+</html>

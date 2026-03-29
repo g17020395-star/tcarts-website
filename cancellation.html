@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cancellation Policy – TC Arts</title>
+  <meta name="description" content="TC Arts cancellation and refund policy." />
+  <link rel="stylesheet" href="/src/css/global.css" />
+</head>
+<body>
+  <div class="main-content">
+    <section class="page-header">
+      <div class="container">
+        <h1>Cancellation <span class="gradient-text">Policy</span></h1>
+        <p>Understand our refund and cancellation terms</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="max-width:800px;">
+        <!-- Policy Cards -->
+        <div class="grid grid-2" style="margin-bottom:2rem;">
+          <div class="glass-card" style="padding:2rem;text-align:center;border-color:rgba(16,185,129,0.3);">
+            <div style="font-size:3rem;margin-bottom:1rem;">✅</div>
+            <h3 style="color:var(--success);margin-bottom:0.5rem;">Before Design Starts</h3>
+            <p style="font-size:2rem;font-weight:800;margin-bottom:0.5rem;">100%</p>
+            <p style="color:var(--text-muted);">Full refund guaranteed if you cancel before we start designing</p>
+          </div>
+          <div class="glass-card" style="padding:2rem;text-align:center;border-color:rgba(245,158,11,0.3);">
+            <div style="font-size:3rem;margin-bottom:1rem;">⚠️</div>
+            <h3 style="color:var(--warning);margin-bottom:0.5rem;">After Design Started</h3>
+            <p style="font-size:2rem;font-weight:800;margin-bottom:0.5rem;">70%</p>
+            <p style="color:var(--text-muted);">30% deducted for design work already completed</p>
+          </div>
+        </div>
+
+        <!-- Warning -->
+        <div class="glass-card" style="padding:1.5rem;margin-bottom:2rem;background:rgba(245,158,11,0.05);border-color:rgba(245,158,11,0.2);text-align:center;">
+          <p style="font-size:1.1rem;font-weight:600;color:var(--warning);">
+            ⚠️ Cancellation after design will incur 30% charge
+          </p>
+        </div>
+
+        <!-- Cancel Order Form -->
+        <div class="glass-card" style="padding:2rem;">
+          <h3 style="margin-bottom:1.5rem;">🚫 Cancel an Order</h3>
+          <div class="form-group">
+            <label for="cancelOrderId">Order ID</label>
+            <input type="text" id="cancelOrderId" class="form-control" placeholder="Enter your Order ID" />
+          </div>
+          <div class="form-group">
+            <label for="cancelPhone">Phone Number (for verification)</label>
+            <input type="tel" id="cancelPhone" class="form-control" placeholder="+91 XXXXX XXXXX" />
+          </div>
+          <div class="form-group">
+            <label for="cancelReason">Reason for Cancellation</label>
+            <textarea id="cancelReason" class="form-control" rows="3" placeholder="Tell us why you want to cancel..."></textarea>
+          </div>
+          <button id="cancelBtn" class="btn btn-danger btn-lg" style="width:100%;">Request Cancellation ✕</button>
+          <p style="font-size:0.8rem;color:var(--text-muted);margin-top:1rem;text-align:center;">
+            Note: Cancellation can only be requested before delivery. Refunds are processed within 3–5 business days.
+          </p>
+        </div>
+
+        <!-- FAQ -->
+        <div style="margin-top:2rem;">
+          <h3 style="margin-bottom:1.5rem;">❓ Frequently Asked Questions</h3>
+          <div class="glass-card" style="padding:1.5rem;margin-bottom:1rem;">
+            <h4 style="margin-bottom:0.5rem;">How long does the refund take?</h4>
+            <p style="font-size:0.9rem;color:var(--text-muted);">Refunds are processed within 3–5 business days to your original payment method.</p>
+          </div>
+          <div class="glass-card" style="padding:1.5rem;margin-bottom:1rem;">
+            <h4 style="margin-bottom:0.5rem;">Can I cancel after delivery?</h4>
+            <p style="font-size:0.9rem;color:var(--text-muted);">No, cancellation is only possible before the product is delivered.</p>
+          </div>
+          <div class="glass-card" style="padding:1.5rem;">
+            <h4 style="margin-bottom:0.5rem;">What if my product is damaged?</h4>
+            <p style="font-size:0.9rem;color:var(--text-muted);">Contact us on WhatsApp within 24 hours of delivery for a free replacement.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script type="module" src="/src/js/cancellation.js"></script>
+</body>
+</html>

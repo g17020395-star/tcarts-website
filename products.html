@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Products – TC Arts</title>
+  <meta name="description" content="Browse our complete range of design products — flex banners, LED boards, photo frames, social media designs, and video editing services." />
+  <link rel="stylesheet" href="/src/css/global.css" />
+</head>
+<body>
+  <div class="main-content">
+    <section class="page-header">
+      <div class="container">
+        <h1>Our <span class="gradient-text">Products</span></h1>
+        <p>Premium design products at the best prices</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-chips" id="filterChips">
+          <button class="filter-chip active" data-cat="all">All Products</button>
+          <button class="filter-chip" data-cat="photo_frame">🖼️ Photo Frames</button>
+          <button class="filter-chip" data-cat="flex_banner">🪧 Flex Banners</button>
+          <button class="filter-chip" data-cat="led_board">💡 LED Boards</button>
+          <button class="filter-chip" data-cat="social_media">📱 Social Media</button>
+          <button class="filter-chip" data-cat="video_editing">🎬 Video Editing</button>
+        </div>
+
+        <div class="grid grid-4" id="productsGrid">
+          <!-- Products loaded from Supabase -->
+          <div class="skeleton" style="height: 300px;"></div>
+          <div class="skeleton" style="height: 300px;"></div>
+          <div class="skeleton" style="height: 300px;"></div>
+          <div class="skeleton" style="height: 300px;"></div>
+        </div>
+
+        <div id="emptyState" style="display:none; text-align:center; padding: 3rem;">
+          <p style="font-size: 3rem;">🔍</p>
+          <h3>No products found</h3>
+          <p style="color: var(--text-muted);">Try selecting a different category</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script type="module" src="/src/js/products.js"></script>
+</body>
+</html>

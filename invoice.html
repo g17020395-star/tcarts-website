@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Invoice – TC Arts</title>
+  <meta name="description" content="Your TC Arts order invoice. Download as PDF." />
+  <link rel="stylesheet" href="/src/css/global.css" />
+</head>
+<body>
+  <div class="main-content">
+    <section class="page-header">
+      <div class="container">
+        <h1>Your <span class="gradient-text">Invoice</span></h1>
+        <p>Order confirmed! Here are your details.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="max-width:700px;">
+        <div class="glass-card" style="padding:2.5rem;" id="invoiceCard">
+          <!-- Invoice Header -->
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:2rem;flex-wrap:wrap;gap:1rem;">
+            <div>
+              <h2 style="margin-bottom:0.25rem;">🎨 TC Arts</h2>
+              <p style="font-size:0.85rem;color:var(--text-muted);">Design Studio & Print Shop</p>
+            </div>
+            <div style="text-align:right;">
+              <span class="badge badge-completed" style="font-size:0.85rem;padding:0.4rem 1rem;">✅ CONFIRMED</span>
+              <p style="font-size:0.8rem;color:var(--text-muted);margin-top:0.5rem;" id="invoiceDate"></p>
+            </div>
+          </div>
+
+          <!-- Order Details -->
+          <div style="border:1px solid var(--border-color);border-radius:var(--radius-md);overflow:hidden;margin-bottom:1.5rem;">
+            <div style="padding:1rem;background:var(--bg-glass);">
+              <strong>Invoice Details</strong>
+            </div>
+            <div style="padding:1rem;">
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;">
+                <div>
+                  <p style="font-size:0.8rem;color:var(--text-muted);">Order ID</p>
+                  <p id="invOrderId" style="font-weight:600;word-break:break-all;"></p>
+                </div>
+                <div>
+                  <p style="font-size:0.8rem;color:var(--text-muted);">Customer Name</p>
+                  <p id="invName" style="font-weight:600;"></p>
+                </div>
+                <div>
+                  <p style="font-size:0.8rem;color:var(--text-muted);">Product</p>
+                  <p id="invProduct" style="font-weight:600;"></p>
+                </div>
+                <div>
+                  <p style="font-size:0.8rem;color:var(--text-muted);">Payment Type</p>
+                  <p id="invPayType" style="font-weight:600;"></p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Price Breakdown -->
+          <div style="border:1px solid var(--border-color);border-radius:var(--radius-md);overflow:hidden;margin-bottom:1.5rem;">
+            <div style="padding:1rem;background:var(--bg-glass);">
+              <strong>💰 Payment Breakdown</strong>
+            </div>
+            <div style="padding:1rem;">
+              <div style="display:flex;justify-content:space-between;margin-bottom:0.75rem;">
+                <span>Total Price</span>
+                <strong id="invTotal"></strong>
+              </div>
+              <div style="display:flex;justify-content:space-between;margin-bottom:0.75rem;color:var(--success);">
+                <span>Paid Amount</span>
+                <strong id="invPaid"></strong>
+              </div>
+              <div style="display:flex;justify-content:space-between;padding-top:0.75rem;border-top:1px solid var(--border-color);color:var(--warning);">
+                <span>Remaining Balance</span>
+                <strong id="invRemaining"></strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- Delivery Info -->
+          <div class="glass-card" style="padding:1.25rem;margin-bottom:2rem;background:rgba(16,185,129,0.05);border-color:rgba(16,185,129,0.2);">
+            <p style="display:flex;align-items:center;gap:0.5rem;margin-bottom:0.5rem;">
+              📦 <strong>Estimated Delivery: 3–7 working days</strong>
+            </p>
+            <p style="font-size:0.85rem;color:var(--text-muted);">
+              ⚠️ Cancellation after design work starts will incur a<strong style="color:var(--danger);"> 30% charge</strong>.
+            </p>
+          </div>
+
+          <!-- Actions -->
+          <div style="display:flex;gap:1rem;flex-wrap:wrap;">
+            <button id="downloadBtn" class="btn btn-primary btn-lg" style="flex:1;">📄 Download PDF</button>
+            <a href="https://wa.me/91XXXXXXXXXX?text=Hi%20TC%20Arts!%20My%20order%20ID%20is%20" id="whatsappBtn" target="_blank" class="btn btn-success btn-lg" style="flex:1;">💬 WhatsApp Confirm</a>
+          </div>
+
+          <div style="text-align:center;margin-top:1.5rem;">
+            <a href="/" class="btn btn-secondary">← Back to Home</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script type="module" src="/src/js/invoice.js"></script>
+</body>
+</html>

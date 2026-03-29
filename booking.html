@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book Order – TC Arts</title>
+  <meta name="description" content="Place your order with TC Arts. Fill in your details, upload your design, and make payment via UPI." />
+  <link rel="stylesheet" href="/src/css/global.css" />
+</head>
+<body>
+  <div class="main-content">
+    <section class="page-header">
+      <div class="container">
+        <h1>Book Your <span class="gradient-text">Order</span></h1>
+        <p>Fill in the details below and we'll get started on your design</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="max-width:800px;">
+        <form id="bookingForm" class="glass-card" style="padding:2rem;">
+          <div class="grid grid-2">
+            <div class="form-group">
+              <label for="custName">Full Name *</label>
+              <input type="text" id="custName" class="form-control" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label for="custPhone">Phone Number *</label>
+              <input type="tel" id="custPhone" class="form-control" placeholder="+91 XXXXX XXXXX" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="custAddress">Delivery Address *</label>
+            <textarea id="custAddress" class="form-control" rows="2" placeholder="Full delivery address" required></textarea>
+          </div>
+
+          <div class="grid grid-2">
+            <div class="form-group">
+              <label for="productSelect">Product / Service *</label>
+              <select id="productSelect" class="form-control" required>
+                <option value="">Select Product</option>
+                <optgroup label="Photo Frames">
+                  <option value="Classic Frame 8x10" data-price="350">Classic Frame 8x10 – ₹350</option>
+                  <option value="Premium Frame 12x18" data-price="750">Premium Frame 12x18 – ₹750</option>
+                  <option value="Premium Frame 16x24" data-price="1100">Premium Frame 16x24 – ₹1,100</option>
+                  <option value="Collage Frame" data-price="1200">Collage Frame – ₹1,200</option>
+                </optgroup>
+                <optgroup label="Flex Banners">
+                  <option value="Flex Banner 3x4" data-price="450">Flex Banner 3x4 – ₹450</option>
+                  <option value="Flex Banner 5x3" data-price="600">Flex Banner 5x3 – ₹600</option>
+                </optgroup>
+                <optgroup label="LED Boards">
+                  <option value="LED Board Small" data-price="2500">LED Board Small – ₹2,500</option>
+                  <option value="LED Board Large" data-price="5500">LED Board Large – ₹5,500</option>
+                </optgroup>
+                <optgroup label="Digital Services">
+                  <option value="Social Media Design" data-price="199">Social Media Design – ₹199</option>
+                  <option value="Ad Design" data-price="399">Ad Design – ₹399</option>
+                  <option value="Reel Editing" data-price="499">Reel Editing – ₹499</option>
+                  <option value="YouTube Video Editing" data-price="1500">YouTube Video Editing – ₹1,500</option>
+                </optgroup>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="quantity">Quantity *</label>
+              <input type="number" id="quantity" class="form-control" min="1" value="1" required />
+            </div>
+          </div>
+
+          <!-- File Upload -->
+          <div class="form-group">
+            <label>Upload Image / Logo (optional)</label>
+            <div class="file-upload-area" id="uploadArea">
+              <div class="upload-icon">📁</div>
+              <p>Click to upload or drag & drop</p>
+              <p style="font-size:0.8rem;color:var(--text-muted);">Supports: JPG, PNG, PDF (Max 10MB)</p>
+              <input type="file" id="fileInput" accept=".jpg,.jpeg,.png,.pdf" style="display:none;" />
+            </div>
+            <div id="filePreview" style="display:none;margin-top:1rem;padding:1rem;background:var(--bg-glass);border-radius:var(--radius-md);display:none;">
+              <span id="fileName"></span>
+              <button type="button" onclick="removeFile()" style="margin-left:1rem;color:var(--danger);cursor:pointer;background:none;">✕ Remove</button>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="notes">Additional Notes</label>
+            <textarea id="notes" class="form-control" rows="3" placeholder="Any special instructions..."></textarea>
+          </div>
+
+          <!-- Payment Type -->
+          <div class="form-group">
+            <label>Payment Type *</label>
+            <div style="display:flex;gap:1rem;flex-wrap:wrap;">
+              <label class="glass-card" style="padding:1rem 1.5rem;cursor:pointer;display:flex;align-items:center;gap:0.75rem;flex:1;min-width:200px;">
+                <input type="radio" name="paymentType" value="advance" checked style="accent-color:var(--accent-primary);width:18px;height:18px;" />
+                <div>
+                  <strong>Advance Payment (80%)</strong>
+                  <p style="font-size:0.8rem;color:var(--text-muted);margin:0;">Pay 80% now, rest on delivery</p>
+                </div>
+              </label>
+              <label class="glass-card" style="padding:1rem 1.5rem;cursor:pointer;display:flex;align-items:center;gap:0.75rem;flex:1;min-width:200px;">
+                <input type="radio" name="paymentType" value="full" style="accent-color:var(--accent-primary);width:18px;height:18px;" />
+                <div>
+                  <strong>Full Payment (100%)</strong>
+                  <p style="font-size:0.8rem;color:var(--text-muted);margin:0;">Pay complete amount now</p>
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <!-- Price Summary -->
+          <div class="glass-card" style="padding:1.5rem;margin-bottom:1.5rem;background:linear-gradient(135deg,rgba(124,58,237,0.08),rgba(168,85,247,0.04));">
+            <h4 style="margin-bottom:1rem;">💰 Price Summary</h4>
+            <div style="display:flex;justify-content:space-between;margin-bottom:0.5rem;">
+              <span>Unit Price:</span>
+              <span id="unitPrice">₹0</span>
+            </div>
+            <div style="display:flex;justify-content:space-between;margin-bottom:0.5rem;">
+              <span>Quantity:</span>
+              <span id="qtyDisplay">1</span>
+            </div>
+            <div style="display:flex;justify-content:space-between;margin-bottom:0.5rem;border-top:1px solid var(--border-color);padding-top:0.5rem;">
+              <strong>Total Price:</strong>
+              <strong id="totalPrice" style="font-size:1.2rem;">₹0</strong>
+            </div>
+            <div style="display:flex;justify-content:space-between;margin-bottom:0.5rem;color:var(--success);">
+              <span>Amount to Pay Now:</span>
+              <strong id="payNow">₹0</strong>
+            </div>
+            <div style="display:flex;justify-content:space-between;color:var(--warning);">
+              <span>Remaining Balance:</span>
+              <strong id="remaining">₹0</strong>
+            </div>
+          </div>
+
+          <div style="display:flex;align-items:center;gap:0.5rem;margin-bottom:1.5rem;font-size:0.85rem;color:var(--text-muted);">
+            📦 Estimated Delivery: <strong style="color:var(--text-primary);">3–7 working days</strong>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-lg" style="width:100%;">
+            Proceed to Payment 💳
+          </button>
+        </form>
+      </div>
+    </section>
+  </div>
+
+  <script type="module" src="/src/js/booking.js"></script>
+</body>
+</html>
